@@ -17,7 +17,7 @@ Computer Science graduate who enjoys turning messy real-world workflows into rel
 
 ## 🚀 Featured Projects
 
-### [Ekstra PH](https://github.com/izynegallardo/ekstra-ph)
+### [Ekstra](https://github.com/izynegallardo/ekstra-ph)
 
 Built for on-demand hyperlocal task marketplace that connects Filipinos who want quick income with neighbors who need errands and chores done (pabili, pakyawan, lipat gamit and more).
 
