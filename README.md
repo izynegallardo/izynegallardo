@@ -45,8 +45,8 @@ A RAG-powered anime recommendation bot. Source: [watchuwanime](https://github.co
 `JavaScript` `RAG` `pgvector` `Supabase` `Vercel`
 
 ### Also built
-- 🧠 [**Deceit**](https://github.com/sieghart10/deceit): fake-news detector using Bag of Words + Naive Bayes and scoring heuristics (Python)
-- 🎰 [**IE Lotto**](https://github.com/sieghart10/ie-lotto): React + Vite app with HAProxy load balancing and a master-slave server architecture
+- 🧠 [**Deceit**](https://github.com/izynegallardo/deceit): fake-news detector using Bag of Words + Naive Bayes and scoring heuristics (Python)
+- 🎰 [**IE Lotto**](https://github.com/izynegallardo/ie-lotto): React + Vite app with HAProxy load balancing and a master-slave server architecture
 - 📦 [**create-ja-express**](https://www.npmjs.com/package/create-ja-express) and [**create-vanilla-spa**](https://www.npmjs.com/package/create-vanilla-spa): published npm project scaffolders
 - 🦆 [**Smart Duck**](https://chromewebstore.google.com/detail/smart-duck/pilioinemkligcmnjjlagbepddckibjd): Chrome extension that automatically lowers the volume of background tabs
 - 🎨 [**Disenuio**](https://disenuio.vercel.app): custom React component library
