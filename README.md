@@ -34,10 +34,11 @@ A full-stack web platform for the Municipality of Pandi, Bulacan, built as a the
 
 - **Secure auth:** JWT in HTTP-only cookies, OTP verification and Google OAuth
 - **Server-side rendering:** custom Express + Vite SSR server for React 19
-- **Cloud integrations:** S3 + CloudFront storage, Gmail API email, SMS via an Android gateway with Semaphore fallback
+- **Cloud integrations:** private S3 media served through CloudFront signed URLs, Gmail API email, SMS via an Android gateway with Semaphore fallback
+- **Edge & CDN:** Cloudflare in front of the site for CDN caching, DNS and protection
 - **Deployment:** Dockerized with Docker Compose and Caddy (auto HTTPS)
 
-`React` `Vite` `Express` `TypeScript` `MySQL` `AWS S3` `Docker` `Caddy`
+`React` `Vite` `Express` `TypeScript` `MySQL` `AWS S3` `CloudFront` `Cloudflare` `Docker` `Caddy`
 
 ### [WatchUWanime](https://watchuwanime.vercel.app)
 A RAG-powered anime recommendation bot. Source: [watchuwanime](https://github.com/izynegallardo/watchuwanime). Related: [retrieval-augmented-generation](https://github.com/izynegallardo/retrieval-augmented-generation), a sample using OpenAI, OpenRouter and Supabase pgvector embeddings.
@@ -62,7 +63,7 @@ A RAG-powered anime recommendation bot. Source: [watchuwanime](https://github.co
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
 
 **Cloud, Testing & Tooling**  
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325.svg?style=for-the-badge&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Playwright](https://custom-icon-badges.demolab.com/badge/-playwright-%232EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![AWS](https://custom-icon-badges.demolab.com/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325.svg?style=for-the-badge&logo=jest&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Playwright](https://custom-icon-badges.demolab.com/badge/-playwright-%232EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
